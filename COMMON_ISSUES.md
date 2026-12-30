@@ -12,6 +12,8 @@ The speaker 'pops' when you boot you device and when you play media for the firs
 You are playing music (or anything) you do some mundane thing like close a browser tab or save a file in a text editor and out of nowhere your speaker stops working. I have no idea why this happens, what I do know is how to fix this.
 Also note that this same thing happens quite often when muting/unmuting the speaker.
 
+> **Kernel-level fix:** On `sof_es8336`, `sof_8336_trigger()` forces `gpio_speakers` off on `STOP` without re-enabling it on `START`. See [X1_NEO.md](X1_NEO.md) for a 3-line `mod_delayed_work` fix (also tracked in [thesofproject/linux#5967](https://github.com/thesofproject/linux/issues/5967)).
+
 - #### Manual method
     - Open pavucontrol (Volume control)
     - Go to 'Configuration' tab

@@ -59,6 +59,8 @@ If you run `alsa-info.sh`, you'll see that the BIOS ACPI tables report the audio
 
 #### See [COMMON_ISSUES.md](COMMON_ISSUES.md) for fixes to some common issues you'll encounter
 
+#### See [X1_NEO.md](X1_NEO.md) for Infinix INBOOK X1 NEO (`SSP1` / `ESSX8326`) notes and the `0%` volume/mute fix
+
 ---
 
 
